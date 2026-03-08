@@ -1,12 +1,13 @@
 {
   "name": "roblox-catalog-proxy",
   "version": "1.0.0",
-  "description": "Dynamic accessory proxy for Roblox",
+  "description": "A proxy server to fetch Roblox accessories dynamically",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^4.18.2",
     "node-fetch": "^2.6.7"
   }
